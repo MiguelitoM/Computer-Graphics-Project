@@ -1,2 +1,5 @@
 # Computer-Graphics-Project
-Project developed for my Computer Graphics class.
+
+This repository will contain the project developed for the Computer Graphics course at Instituto Superior Técnico.
+
+🚧 Work in progress — content will be added soon.
